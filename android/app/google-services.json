@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "47327738323",
+    "project_id": "contactly-84f37",
+    "storage_bucket": "contactly-84f37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47327738323:android:7d3f9d4e58b85231ab5726",
+        "android_client_info": {
+          "package_name": "com.example.contactly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUzA0VbnAIgA-YXB6nFWNzGRiaSO8lOOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

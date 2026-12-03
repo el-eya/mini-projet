@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glassfish-web-app PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 Servlet 3.0//EN" "http://glassfish.org/dtds/glassfish-web-app_3_0-1.dtd">
+<glassfish-web-app error-url="">
+    <!-- URL attendue par Flutter : http://localhost:8080/contactly-rest/api/contacts -->
+    <context-root>/contactly-rest</context-root>
+    <!-- Les librairies du WAR (Jackson, Validator, gRPC...) passent avant celles de GlassFish -->
+    <class-loader delegate="false"/>
+</glassfish-web-app>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.contactly</groupId>
+    <artifactId>soap-service</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>war</packaging>
+
+    <properties>
+        <!-- provided = GlassFish (JAX-WS déjà inclus). Pour Tomcat ou SoapServer.main : mvn package -Ptomcat -->
+        <jaxws.scope>provided</jaxws.scope>
+        <maven.compiler.source>1.8</maven.compiler.source>
+        <maven.compiler.target>1.8</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <!-- Implémentation JAX-WS (GlassFish : fournie ; Tomcat / Java 11+ : profil tomcat) -->
+        <dependency>
+            <groupId>com.sun.xml.ws</groupId>
+            <artifactId>jaxws-rt</artifactId>
+            <version>2.3.7</version>
+            <scope>${jaxws.scope}</scope>
+        </dependency>
+    </dependencies>
+
+    <profiles>
+        <profile>
+            <id>tomcat</id>
+            <properties>
+                <jaxws.scope>compile</jaxws.scope>
+            </properties>
+        </profile>
+    </profiles>
+
+    <build>
+        <finalName>contactly-soap</finalName>
+    </build>
+
+</project>
