@@ -1,3 +1,4 @@
+ HEAD
 # Mini-projet – Application de gestion des contacts
 
 ## 1. Présentation du projet
