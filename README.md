@@ -1,5 +1,5 @@
  HEAD
-# Mini-projet – Application de gestion des contacts
+# Mini-projet – Application de gestion des contacts - Elazzouzi Aya & Jamai Ghofrane DSI31
 
 ## 1. Présentation du projet
 
